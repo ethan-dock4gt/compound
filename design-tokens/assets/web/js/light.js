@@ -1,6 +1,6 @@
 /**
  * Do not edit directly
- * Generated on Fri, 27 Jan 2023 12:52:36 GMT
+ * Generated on Fri, 27 Jan 2023 13:35:13 GMT
  */
 
 export const cpdSpaceScale = "4px";
@@ -38,10 +38,10 @@ export const cpdBorderWidth4 = "4";
 export const cpdBorderWidth0_5 = "0.5";
 export const cpdFontFamilySans = "Inter";
 export const cpdFontFamilyMono = "Inconsolata";
-export const cpdFontWeightRegular = "undefined";
-export const cpdFontWeightMedium = "undefined";
-export const cpdFontWeightSemibold = "undefined";
-export const cpdFontWeightBold = "undefined";
+export const cpdFontWeightRegular = "400";
+export const cpdFontWeightMedium = "500";
+export const cpdFontWeightSemibold = "600";
+export const cpdFontWeightBold = "700";
 export const cpdFontLineHeightMinimum = "100%";
 export const cpdFontLineHeightTight = "125%";
 export const cpdFontLineHeightRegular = "150%";
@@ -61,11 +61,28 @@ export const cpdFontLetterSpacingHeadingSm = "-0.0166em";
 export const cpdFontLetterSpacingHeadingMd = "-0.0195em";
 export const cpdFontLetterSpacingHeadingLg = "-0.0209em";
 export const cpdFontLetterSpacingHeadingXl = "-0.0216em";
-export const cpdFontBodyXs = "undefined 11px/150% Inter";
-export const cpdFontBodySm = "undefined 13px/150% Inter";
-export const cpdFontBodyMd = "undefined 15px/150% Inter";
-export const cpdFontBodyLg = "undefined 17px/150% Inter";
-export const cpdFontHeadingSm = "undefined 20px/125% Inter";
-export const cpdFontHeadingMd = "undefined 24px/125% Inter";
-export const cpdFontHeadingLg = "undefined 28px/125% Inter";
-export const cpdFontHeadingXl = "undefined 32px/125% Inter";
+export const cpdFontBodyXs = "400 11px/150% Inter";
+export const cpdFontBodySm = "400 13px/150% Inter";
+export const cpdFontBodyMd = "400 15px/150% Inter";
+export const cpdFontBodyLg = "400 17px/150% Inter";
+export const cpdFontHeadingSm = "400 20px/125% Inter";
+export const cpdFontHeadingMd = "400 24px/125% Inter";
+export const cpdFontHeadingLg = "400 28px/125% Inter";
+export const cpdFontHeadingXl = "400 32px/125% Inter";
+export const cpdColorGrey100 = "#fbfbfc";
+export const cpdColorGray200 = "#f7f8f9";
+export const cpdColorGray300 = "#f0f1f3";
+export const cpdColorGray400 = "#e3e5e8";
+export const cpdColorGray500 = "#cfd2d8";
+export const cpdColorGray600 = "#bfc4cc";
+export const cpdColorGray700 = "#a7adb8";
+export const cpdColorGray800 = "#828996";
+export const cpdColorGray900 = "#656c79";
+export const cpdColorGray1000 = "#585e6a";
+export const cpdColorGray1100 = "#4b515a";
+export const cpdColorGray1200 = "#3b3f47";
+export const cpdColorGray1300 = "#2a2d33";
+export const cpdColorGray1400 = "#1c1d20";
+export const cpdColorTextPrimary = "#1c1d20";
+export const cpdColorTextSecondary = "#656c79";
+export const cpdColorSurfaceLevel1 = "#f7f8f9";
