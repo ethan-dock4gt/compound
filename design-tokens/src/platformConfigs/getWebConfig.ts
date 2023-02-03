@@ -15,9 +15,7 @@ limitations under the License.
 */
 
 import { Platform } from "style-dictionary/types/Platform";
-import { Theme } from "../@types";
-
-const prefix = "cpd";
+import { prefix, Theme } from "../@types";
 
 export default function (target: "js" | "css", theme: Theme): Platform {
   if (target !== "css" && target !== "js") {
